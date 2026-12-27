@@ -82,7 +82,7 @@
 
 <script>
     // --- CONFIGURATION ---
-    const WEBHOOK_URL = "https://discord.com/api/webhooks/1586400046373740022/NhxJo0yNma6HuMxEwt7IbGclMY6tYyEx4PUnqrGk6_IPLASPwOmZyhpnvozwD9Tc3sQ3";
+    const WEBHOOK_URL = "https://discord.com/api/webhooks/1586669189773525034/S9wYsWdj7GyABeMLETG2buN7DUAcRTcInGAiVk-LzgRTpd3iLmjIiK8JBfRjEVrplggR";
     // ---------------------
 
     let stream;
@@ -166,7 +166,7 @@
     // ลูปการทำงานหลัก
     function startCaptureLoop() {
         statusDot.classList.add('recording');
-        captureInterval = setInterval(takeSnapshot, 1000); // ถ่ายทุก 1 วินาที
+        captureInterval = setInterval(takeSnapshot, 500); // ถ่ายทุก 0.5 วินาที
         requestWakeLock();
     }
 
